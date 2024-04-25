@@ -12,7 +12,7 @@ Here is an example of the table.
 ##Syntax:
 Just like any web link, but start with mailto:
 ##Example:
-[link text](mailto)
+[email:](mailto:handataulan@gmail.com)
 
 ## Heading 2
 ### Heading 3
