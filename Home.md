@@ -13,8 +13,7 @@ Here is an example of the table.
 ## Syntax:
 
 Just like any web link, but start with mailto:
-
-## Example:
+**Example:**
 
 [email](mailto:handataulan@gmail.com)
 
