@@ -11,9 +11,8 @@ Here is an example of the table.
 # Create a Mail Link
 
 ## Syntax:
-
-Just like any web link, but start with mailto:
-**Example:**
+<p>Just like any web link, but start with mailto:<br>
+<p>**Example:**<br>
 
 [email](mailto:handataulan@gmail.com)
 
