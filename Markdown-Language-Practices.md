@@ -17,7 +17,7 @@ Here is an example of the table.
 [handataulan@gmail.com](mailto:handataulan@gmail.com)
 
 # Uploading a Picture
-![An Image of a bird.](Phaethon_lepturus_(Warwick,_Bermuda)_(cropped).jpg)
+![ An Image of a bird. ](Phaethon_lepturus_(Warwick,_Bermuda)_(cropped).jpg)
 
 
 ## Heading 2
