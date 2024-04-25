@@ -2,9 +2,9 @@
 
 Here is my text. Lorem ipsum.
 
-| Syntax | Description |
+| Information Type | Description |
 | ----------- | ----------- |
-| Header | Title |
+| Concept | Use it to provide conceptual information, answering the question "What it this?" |
 | Paragraph | Text |
 
 ## Heading 2
