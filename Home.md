@@ -1,4 +1,4 @@
-# Hpw to Create a Table Using Markdown
+# How to Create a Table Using Markdown
 
 Here is an example of the table.
 
@@ -9,10 +9,14 @@ Here is an example of the table.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 # Create a Mail Link
-##Syntax:
+
+## Syntax:
+
 Just like any web link, but start with mailto:
-##Example:
-[email:](mailto:handataulan@gmail.com)
+
+## Example:
+
+[email](mailto:handataulan@gmail.com)
 
 ## Heading 2
 ### Heading 3
