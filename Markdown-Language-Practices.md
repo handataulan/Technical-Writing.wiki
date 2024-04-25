@@ -18,7 +18,7 @@ Here is an example of the table.
 
 # Uploading a Picture
 
-![The San Juan Mountains are beautiful!](Phaethon_lepturus_(Warwick,_Bermuda)_(cropped).jpg "A Picture of a Bird")
+![A Picture of a Bird](Phaethon_lepturus_(Warwick,_Bermuda)_(cropped).jpg)
 
 
 ## Heading 2
