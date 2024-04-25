@@ -18,8 +18,7 @@ Here is an example of the table.
 
 # Uploading a Picture
 
-![A Picture of a Bird](Phaethon_lepturus_(Warwick,_Bermuda)_(cropped).jpg)
-
+![A Picture of a Bird](https://github.com/handataulan/Technical-Writing/blob/main/Phaethon_lepturus_(Warwick%2C_Bermuda)_(cropped).jpg)
 
 ## Heading 2
 ### Heading 3
