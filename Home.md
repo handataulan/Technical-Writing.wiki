@@ -16,6 +16,10 @@ Here is an example of the table.
 **Example:**<br>
 [handataulan@gmail.com](mailto:handataulan@gmail.com)
 
+# Uploading a Picture
+![An Image of a bird. ](https://github.com/handataulan/Technical-Writing.git)
+
+
 ## Heading 2
 ### Heading 3
 
