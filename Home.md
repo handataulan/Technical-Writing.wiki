@@ -13,7 +13,7 @@ Here is an example of the table.
 ## Syntax:
 <p> Just like any web link, but start with <em>mailto</em>: <br>
 
-**Example:**
+**Example:**<br>
 [email](mailto:handataulan@gmail.com)
 
 ## Heading 2
