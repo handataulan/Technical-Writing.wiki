@@ -1,6 +1,6 @@
-# Heading 1
+# Hpw to Create a Table Using Markdown
 
-Here is my text. Lorem ipsum.
+Here is an example of the table.
 
 | Information Type | Description |
 | ----------- | ----------- |
@@ -8,8 +8,13 @@ Here is my text. Lorem ipsum.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
+# Create a Mail Link
+##Syntax:
+Just like any web link, but start with mailto:
+##Example:
+[link text](mailto)
 
+## Heading 2
 ### Heading 3
 
 #### Heading 4
